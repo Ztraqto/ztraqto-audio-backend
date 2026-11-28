@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/product.schema.json",
+  "status": "published",
+  "name": "DirectChrome",
+  "tagline": "Chromium搭載ブラウザプラグイン",
+  "summary": "DAW の中でブラウザを開き、その音声をそのまま DAW へ送るプラグイン。",
+  "category": "utility",
+  "tags": [
+    "BETA"
+  ],
+  "price": 0,
+  "buyUrl": "https://nestware-audio.booth.pm/items/7799004",
+  "accent": "#7AA2FF",
+  "visual": "orbit",
+  "hero": "https://booth.pximg.net/89fbf6d4-34b9-4f1c-aeaf-d0e43a6efb5a/i/7799004/0b44211d-e1ba-4bf2-99f9-40930eba12aa_base_resized.jpg",
+  "formats": [
+    "VST3"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "version": "0.1.0 Beta",
+  "releaseDate": "2025-12-24",
+  "featured": false,
+  "order": 120,
+  "sections": [
+    {
+      "type": "points",
+      "heading": "できること",
+      "items": [
+        {
+          "title": "ブラウザの音声を DAW へ直接送る"
+        },
+        {
+          "title": "設定なしですぐ使える"
+        },
+        {
+          "title": "軽量で低レイテンシー"
+        },
+        {
+          "title": "Chromium を搭載"
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "heading": "仕様",
+      "groups": [
+        {
+          "rows": [
+            {
+              "label": "形式",
+              "value": "VST3"
+            },
+            {
+              "label": "動作環境",
+              "value": "Windows"
+            },
+            {
+              "label": "バージョン",
+              "value": "0.1.0 ベータ（2025年12月24日）"
+            },
+            {
+              "label": "注意",
+              "value": "ベータ版の製品です。利用規約を必ずご確認ください。"
+            },
+            {
+              "label": "提供元",
+              "value": "旧 Nestware Audio（NWA）で公開していた製品です。ダウンロードは Booth から行えます。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "DirectChrome を無料で入手",
+      "body": "DAW の中で直接ブラウザを起動し、ブラウザの音声をそのまま DAW へ送ります。リファレンス曲をダウンロードしなくても、その場で聴き比べられます。\n\nBooth のページから無料でダウンロードできます。"
+    }
+  ]
+}

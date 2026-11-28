@@ -14,6 +14,12 @@
       "order": 20
     },
     {
+      "slug": "saturation",
+      "name": "サチュレーション・ディストーション",
+      "description": "倍音を足して、太さと存在感をつくる",
+      "order": 25
+    },
+    {
       "slug": "utility",
       "name": "ユーティリティ",
       "description": "メーター、アナライザー、便利な道具",
