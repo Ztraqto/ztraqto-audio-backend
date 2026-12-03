@@ -26,6 +26,7 @@ schema/                 JSON の書き方（VS Code などで補完と確認が�
 | `price` | 円。`0` で「無料」 |
 | `sale` | `{ "price": 6800, "startsAt": "2026-12-01", "endsAt": "2026-12-31T23:59", "label": "発売記念" }`。時刻は時差を書かなければ日本時間。終了日時があるとカウントダウンが出る |
 | `buyUrl` `demoUrl` `manualUrl` | https の booth.pm / ztraqto.com。**公開（published）には `buyUrl` か `COMING_SOON` が必要** |
+| `download` | `{ "label": "Plugnity でダウンロード", "url": "https://discord.com/invite/…" }`。Booth の代わり（または横）に出すダウンロードボタン。url は https の ztraqto.com か Discord の招待。**`buyUrl` がなくても `download` があれば公開できる**（例: `products/wipper.json`） |
 | `hero` `icon` | `"images/athena-qx/hero.webp"` のようなパス |
 | `accent` `visual` | 製品の色（`#9B7BFF`）、画像がないときの動く絵（`eq` `wave` `spectrum` `orbit`） |
 | `licenseProductId` | License の製品ID（`ZAATQ001`）。持っている人に「所有しています」を出す |

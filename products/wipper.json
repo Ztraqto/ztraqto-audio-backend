@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/product.schema.json",
+  "status": "published",
+  "name": "Wipper",
+  "tagline": "DAW の画面と音を、そのまま録画",
+  "summary": "DAW に挿すだけで、DAW の画面とマスターの音を合わせて MP4 に録画するプラグイン兼アプリ。録った動画は Discord などに送れる大きさに圧縮できます。Windows 版のベータを Plugnity で配布しています。",
+  "category": "utility",
+  "tags": [
+    "BETA",
+    "NEW"
+  ],
+  "download": {
+    "label": "Plugnity でダウンロード",
+    "url": "https://discord.com/invite/PvuHyEyyMx"
+  },
+  "accent": "#E5484D",
+  "visual": "wave",
+  "formats": [
+    "VST3",
+    "CLAP",
+    "Standalone"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "version": "0.1.0 Beta",
+  "releaseDate": "2026-12-04",
+  "featured": false,
+  "order": 50,
+  "seoDescription": "Wipper は DAW の画面とマスターの音を MP4 に録画するプラグイン兼アプリ（VST3 / CLAP / スタンドアロン、Windows）。ベータ版を Plugnity で配布中。",
+  "sections": [
+    {
+      "type": "points",
+      "heading": "できること",
+      "items": [
+        {
+          "title": "DAW の画面とマスターの音を、合わせて録画",
+          "body": "マスターに挿すと、DAW の音をそのまま録音しながら画面を録画します。音は DAW の中から受け取るので、録音のための設定はいりません。"
+        },
+        {
+          "title": "DAW のウィンドウだけを撮る",
+          "body": "DAW の前に重なったほかのウィンドウは映りません。モニター全体や、選んだウィンドウ・範囲を撮ることもできます。"
+        },
+        {
+          "title": "送れる大きさに圧縮",
+          "body": "録った動画を Discord（20 MB）などに合わせた大きさに圧縮できます。"
+        },
+        {
+          "title": "落ちても録画が残る",
+          "body": "録画は少しずつファイルに書き出すので、DAW が落ちてもそれまでの分を再生できます。"
+        }
+      ]
+    },
+    {
+      "type": "offer",
+      "eyebrow": "ベータ版",
+      "heading": "Windows 版のベータを Plugnity で配布しています",
+      "body": "Wipper のベータ版は、DTM プラグイン開発コミュニティ「Plugnity」（Discord）で配布しています。参加すると、インストーラーのダウンロードと、感想・不具合の報告ができます。",
+      "items": [
+        "Windows 10 / 11（64 ビット）",
+        "スタンドアロン版・VST3 版・CLAP 版を 1 つのインストーラーで"
+      ],
+      "note": "ベータ版は現状のまま提供するもので、動作は保証されません。大切な録画やプロジェクトで使う前にバックアップを取ってください。macOS 版は準備中です。",
+      "url": "https://audio.ztraqto.com/plugnity",
+      "linkLabel": "Plugnity について"
+    },
+    {
+      "type": "specs",
+      "heading": "仕様",
+      "groups": [
+        {
+          "rows": [
+            {
+              "label": "形式",
+              "value": "VST3 / CLAP / スタンドアロン"
+            },
+            {
+              "label": "動作環境",
+              "value": "Windows 10 / 11（64 ビット）"
+            },
+            {
+              "label": "録画",
+              "value": "MP4（H.264）"
+            },
+            {
+              "label": "音声",
+              "value": "AAC / Opus / FLAC"
+            },
+            {
+              "label": "バージョン",
+              "value": "0.1.0 Beta（2026年12月4日）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Wipper のベータ版を試す",
+      "body": "Plugnity（Discord）に参加して、Windows 版のインストーラーをダウンロードしてください。"
+    }
+  ]
+}

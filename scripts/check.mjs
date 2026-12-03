@@ -64,9 +64,21 @@ for (const name of files) {
     (s.images ?? []).forEach((img, j) => image(file, `sections[${i}].images[${j}]`, img));
   });
   for (const field of ["buyUrl", "demoUrl", "manualUrl"]) link(file, field, p[field]);
+  // 2026-12-04: a download button of its own (a beta handed out in a Discord community): ztraqto.com pages or a Discord invite
+  if (p.download !== undefined && p.download !== null) {
+    const d = p.download;
+    if (typeof d !== "object" || !d.label || !d.url) fail(file, 'download は { "label": "ボタンの文字", "url": "https://…" } にしてください。');
+    else {
+      try {
+        const url = new URL(d.url);
+        const host = url.hostname.toLowerCase();
+        if (url.protocol !== "https:" || !(["discord.gg", "discord.com", "ztraqto.com"].includes(host) || host.endsWith(".ztraqto.com"))) fail(file, "download.url: 使えるリンク先は ztraqto.com と Discord の招待（discord.gg / discord.com）です。");
+      } catch { fail(file, "download.url: URL の形式が正しくありません。"); }
+    }
+  }
   if (p.sale?.price !== undefined && (p.price === undefined || p.price === null || p.sale.price >= p.price)) fail(file, "sale.price は通常価格（price）より安くしてください。");
-  if ((p.status ?? "published") === "published" && !p.buyUrl && !(p.tags ?? []).map((t) => String(t).toUpperCase()).includes("COMING_SOON")) {
-    fail(file, '公開するには buyUrl（Booth）を入れるか、tags に "COMING_SOON" を付けてください。');
+  if ((p.status ?? "published") === "published" && !p.buyUrl && !p.download?.url && !(p.tags ?? []).map((t) => String(t).toUpperCase()).includes("COMING_SOON")) {
+    fail(file, '公開するには buyUrl（Booth）か download（ダウンロードボタン）を入れるか、tags に "COMING_SOON" を付けてください。');
   }
 }
 

@@ -804,6 +804,28 @@
     "manualUrl": {
       "$ref": "#/$defs/link"
     },
+    "download": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "url"
+      ],
+      "description": "Booth の代わり（または横）に出すダウンロードボタン（2026-12-04）。例: { \"label\": \"Plugnity でダウンロード\", \"url\": \"https://discord.com/invite/…\" }。url は https の ztraqto.com のページか Discord の招待（discord.gg / discord.com）。buyUrl がなくても、これがあれば公開できる",
+      "properties": {
+        "label": {
+          "type": "string",
+          "maxLength": 30,
+          "minLength": 1,
+          "description": "ボタンの文字（30文字まで）"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://.+$",
+          "maxLength": 500
+        }
+      }
+    },
     "accent": {
       "type": "string",
       "pattern": "^#[0-9A-Fa-f]{6}$",
