@@ -838,6 +838,10 @@
       "$ref": "#/$defs/image",
       "description": "メイン画像"
     },
+    "ogImage": {
+      "$ref": "#/$defs/image",
+      "description": "X や Discord にリンクを貼ったときの画像（og:image）。省略時は hero。横長（1200×630 くらい）の PNG / JPEG がおすすめ"
+    },
     "icon": {
       "$ref": "#/$defs/image",
       "description": "アイコン（一覧のカードと購入欄）"

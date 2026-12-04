@@ -59,6 +59,7 @@ for (const name of files) {
   if (p.category && !categorySlugs.has(p.category)) fail(file, `category "${p.category}" は categories.json にありません。`);
   image(file, "hero", p.hero);
   image(file, "icon", p.icon);
+  image(file, "ogImage", p.ogImage);
   (p.sections ?? []).forEach((s, i) => {
     image(file, `sections[${i}].image`, s.image);
     (s.images ?? []).forEach((img, j) => image(file, `sections[${i}].images[${j}]`, img));

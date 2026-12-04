@@ -16,6 +16,7 @@
   "accent": "#E5484D",
   "visual": "wave",
   "hero": "images/wipper/editor.webp",
+  "ogImage": "images/wipper/og.jpg",
   "formats": [
     "VST3",
     "CLAP",
