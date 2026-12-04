@@ -5,9 +5,7 @@
   "tagline": "Chromium搭載ブラウザプラグイン",
   "summary": "DAW の中でブラウザを開き、その音声をそのまま DAW へ送るプラグイン。",
   "category": "utility",
-  "tags": [
-    "BETA"
-  ],
+  "tags": [],
   "price": 0,
   "buyUrl": "https://nestware-audio.booth.pm/items/7799004",
   "accent": "#7AA2FF",
