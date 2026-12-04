@@ -15,6 +15,7 @@
   },
   "accent": "#E5484D",
   "visual": "wave",
+  "hero": "images/wipper/editor.webp",
   "formats": [
     "VST3",
     "CLAP",
@@ -50,6 +51,38 @@
           "body": "録画は少しずつファイルに書き出すので、DAW が落ちてもそれまでの分を再生できます。"
         }
       ]
+    },
+    {
+      "type": "feature",
+      "eyebrow": "ミニウィンドウ",
+      "heading": "DAW の横に置いて、ボタン 1 つで録画",
+      "body": "小さなプレビューを見ながら、録画レイアウトプロファイルと品質プリセットを選んで、そのまま録画できます。フル画面のエディタにもすぐ切り替えられます。",
+      "image": "images/wipper/mini-window.webp",
+      "align": "right"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "圧縮",
+      "heading": "Discord に送れる大きさに、あとから圧縮",
+      "body": "録り終わったら「圧縮して小さくする」を押して、圧縮率か 8 MB・10 MB・20 MB などのサイズを選ぶだけ。できあがりの大きさの予測も出ます。元のファイルはそのまま残ります。",
+      "image": "images/wipper/compress.webp",
+      "align": "left"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "品質プリセット",
+      "heading": "画質と音質は、プリセットでまとめて",
+      "body": "解像度・フレームレート・画質・音質をプリセットにまとめて保存できます。1 分あたりの容量の目安も表示されるので、録る前に大きさが分かります。",
+      "image": "images/wipper/quality-preset.webp",
+      "align": "right"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "10 の言語",
+      "heading": "日本語・English・한국어・简体中文 など",
+      "body": "画面の言語は 10 の言語から選べます（既定では PC の言語に合わせます）。",
+      "image": "images/wipper/languages.webp",
+      "align": "left"
     },
     {
       "type": "offer",
