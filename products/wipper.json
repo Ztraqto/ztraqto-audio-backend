@@ -3,15 +3,15 @@
   "status": "published",
   "name": "Wipper",
   "tagline": "DAW の画面と音を、そのまま録画",
-  "summary": "DAW に挿すだけで、DAW の画面とマスターの音を合わせて MP4 に録画するプラグイン兼アプリ。録った動画は Discord などに送れる大きさに圧縮できます。Windows 版のベータを Plugnity で配布しています。",
+  "summary": "DAW に挿すだけで、DAW の画面とマスターの音を合わせて MP4 に録画するプラグイン兼アプリ。録った動画は Discord などに送れる大きさに圧縮できます。Windows 版のベータを無料で配布しています。",
   "category": "utility",
   "tags": [
     "BETA",
     "NEW"
   ],
   "download": {
-    "label": "Plugnity でダウンロード",
-    "url": "https://discord.com/invite/PvuHyEyyMx"
+    "label": "直接ダウンロード",
+    "url": "https://audio.ztraqto.com/alpha/wipper/Wipper-0.1.0-beta-Windows-Setup.exe"
   },
   "accent": "#E5484D",
   "visual": "wave",
@@ -29,7 +29,7 @@
   "releaseDate": "2026-12-04",
   "featured": false,
   "order": 50,
-  "seoDescription": "Wipper は DAW の画面とマスターの音を MP4 に録画するプラグイン兼アプリ（VST3 / CLAP / スタンドアロン、Windows）。ベータ版を Plugnity で配布中。",
+  "seoDescription": "Wipper は DAW の画面とマスターの音を MP4 に録画するプラグイン兼アプリ（VST3 / CLAP / スタンドアロン、Windows）。ベータ版を無料で配布中。",
   "sections": [
     {
       "type": "points",
@@ -88,15 +88,16 @@
     {
       "type": "offer",
       "eyebrow": "ベータ版",
-      "heading": "Windows 版のベータを Plugnity で配布しています",
-      "body": "Wipper のベータ版は、DTM プラグイン開発コミュニティ「Plugnity」（Discord）で配布しています。参加すると、インストーラーのダウンロードと、感想・不具合の報告ができます。",
+      "heading": "Windows 版のベータを無料で配布しています",
+      "body": "インストーラーをダウンロードしてインストールしてください。インストールせずに使いたいときは zip 版もあります。使うときは Discord でログインし、DTM プラグイン開発コミュニティ「Plugnity」（Discord）に参加します。感想・不具合の報告も Plugnity で受け付けています。",
       "items": [
         "Windows 10 / 11（64 ビット）",
-        "スタンドアロン版・VST3 版・CLAP 版を 1 つのインストーラーで"
+        "スタンドアロン版・VST3 版・CLAP 版を 1 つのインストーラーで",
+        "インストーラーを使わない zip 版もあります"
       ],
       "note": "ベータ版は現状のまま提供するもので、動作は保証されません。大切な録画やプロジェクトで使う前にバックアップを取ってください。macOS 版は準備中です。",
-      "url": "https://audio.ztraqto.com/plugnity",
-      "linkLabel": "Plugnity について"
+      "url": "https://audio.ztraqto.com/alpha/wipper/",
+      "linkLabel": "zip 版・すべてのファイル"
     },
     {
       "type": "specs",
@@ -131,7 +132,7 @@
     {
       "type": "cta",
       "heading": "Wipper のベータ版を試す",
-      "body": "Plugnity（Discord）に参加して、Windows 版のインストーラーをダウンロードしてください。"
+      "body": "インストーラーをダウンロードして、Discord でログインすると使えます（Plugnity への参加が必要です）。"
     }
   ]
 }
