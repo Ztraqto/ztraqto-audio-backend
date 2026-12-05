@@ -11,7 +11,7 @@
   ],
   "download": {
     "label": "直接ダウンロード",
-    "url": "https://audio.ztraqto.com/alpha/wipper/Wipper-0.1.0-beta-Windows-Setup.exe"
+    "url": "https://audio.ztraqto.com/alpha/wipper/"
   },
   "accent": "#E5484D",
   "visual": "wave",
@@ -89,15 +89,15 @@
       "type": "offer",
       "eyebrow": "ベータ版",
       "heading": "Windows 版のベータを無料で配布しています",
-      "body": "インストーラーをダウンロードしてインストールしてください。インストールせずに使いたいときは zip 版もあります。使うときは Discord でログインし、DTM プラグイン開発コミュニティ「Plugnity」（Discord）に参加します。感想・不具合の報告も Plugnity で受け付けています。",
+      "body": "ダウンロードのボタンから、インストーラーか zip 版（インストールしない）を選べます。使うときは Discord でログインし、DTM プラグイン開発コミュニティ「Plugnity」（Discord）に参加します。感想・不具合の報告も Plugnity で受け付けています。",
       "items": [
         "Windows 10 / 11（64 ビット）",
         "スタンドアロン版・VST3 版・CLAP 版を 1 つのインストーラーで",
         "インストーラーを使わない zip 版もあります"
       ],
       "note": "ベータ版は現状のまま提供するもので、動作は保証されません。大切な録画やプロジェクトで使う前にバックアップを取ってください。macOS 版は準備中です。",
-      "url": "https://audio.ztraqto.com/alpha/wipper/",
-      "linkLabel": "zip 版・すべてのファイル"
+      "url": "https://audio.ztraqto.com/plugnity",
+      "linkLabel": "Plugnity について"
     },
     {
       "type": "specs",
