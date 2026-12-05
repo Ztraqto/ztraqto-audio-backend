@@ -25,7 +25,7 @@
   "platforms": [
     "Windows"
   ],
-  "version": "0.2.0 Beta",
+  "version": "0.2.1 Beta",
   "releaseDate": "2026-12-05",
   "featured": false,
   "order": 50,
@@ -123,7 +123,7 @@
             },
             {
               "label": "バージョン",
-              "value": "0.2.0 Beta（2026年12月5日）"
+              "value": "0.2.1 Beta（2026年12月5日）"
             }
           ]
         }
