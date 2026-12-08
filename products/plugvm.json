@@ -14,7 +14,7 @@
   },
   "accent": "#6F5BD6",
   "visual": "orbit",
-  "hero": "images/plugvm/editor.webp",
+  "hero": "images/plugvm/hero.webp",
   "ogImage": "images/plugvm/og.jpg",
   "formats": [
     "VST3",
