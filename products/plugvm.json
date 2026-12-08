@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/product.schema.json",
+  "status": "published",
+  "name": "PlugVM",
+  "tagline": "プラグインを、隔離して動かすプラグイン",
+  "summary": "VST3 / CLAP / LV2 のプラグインを中で動かす、プラグインのためのプラグイン。読み込んだプラグインは 1 つずつ別のプロセスで隔離して動くので、プラグインが落ちても DAW は落ちず、自動で復旧します。ノードエディタでプラグインと内蔵ノードをつなぎ、43 のファクトリーアプリをワンクリックで開けます。Windows 版のアルファ版を配布しています。",
+  "category": "utility",
+  "tags": [
+    "NEW"
+  ],
+  "download": {
+    "label": "直接ダウンロード",
+    "url": "https://audio.ztraqto.com/alpha/plugvm/"
+  },
+  "accent": "#6F5BD6",
+  "visual": "orbit",
+  "hero": "images/plugvm/editor.webp",
+  "ogImage": "images/plugvm/og.jpg",
+  "formats": [
+    "VST3",
+    "CLAP",
+    "LV2"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "version": "0.1.0 Alpha",
+  "releaseDate": "2026-12-09",
+  "featured": false,
+  "order": 60,
+  "seoDescription": "PlugVM は VST3 / CLAP / LV2 のプラグインを別のプロセスで隔離して動かすプラグインホスト（VST3 / CLAP / LV2、Windows）。ノードエディタと 43 のファクトリーアプリ付き。アルファ版を配布中。",
+  "sections": [
+    {
+      "type": "points",
+      "heading": "できること",
+      "items": [
+        {
+          "title": "プラグインが落ちても、DAW は落ちない",
+          "body": "PlugVM に読み込んだプラグインは、1 つずつ DAW とは別のプロセスで動きます。プラグインがクラッシュしても DAW は止まらず、PlugVM が自動で復旧します。"
+        },
+        {
+          "title": "プラグインにできることを制限",
+          "body": "ネットワーク・ファイルの書き込み・プログラムの起動などを、プラグインごとに許可するか決められます。隔離のレベルは互換・標準・厳格・最高の 4 段階です。"
+        },
+        {
+          "title": "ノードエディタでつなぐ",
+          "body": "読み込んだプラグインと、VCO・フィルター・エンベロープ・ドライブ回路・ディレイ・3 バンド分割などの内蔵ノードを、パッチケーブルでつなげます。"
+        },
+        {
+          "title": "43 のファクトリーアプリ",
+          "body": "シンセ・ベース・パッド・鍵盤・ドラムから、ドライブ・モジュレーション・ディレイ・リバーブ・ダイナミクスまで。ホーム画面からワンクリックで開けます。"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "eyebrow": "隔離して実行",
+      "heading": "プラグインは 1 つずつ、別のプロセスで",
+      "body": "VST3・CLAP・LV2 のプラグインを PlugVM の中に読み込むと、それぞれが DAW とは別のプロセスで動きます。落ちたプラグインは自動で再起動して元の状態に戻り、DAW はそのまま動き続けます。",
+      "image": "images/plugvm/isolation.webp",
+      "align": "right"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "ノードエディタ",
+      "heading": "プラグインと内蔵ノードを、ケーブルでつなぐ",
+      "body": "VCO・フィルター・エンベロープ・ドライブ回路・ディレイ・3 バンド分割などの内蔵ノードと、読み込んだプラグインを自由に組み合わせられます。ノードはコンテナにまとめることもできます。",
+      "image": "images/plugvm/nodes.webp",
+      "align": "left"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "MakeGUI",
+      "heading": "組んだ音に、自分だけのパネルを",
+      "body": "MakeGUI ノードでノブ・スライダー・トグル・ボタンを並べて、組んだパッチを操作するパネルを作れます。",
+      "image": "images/plugvm/makegui.webp",
+      "align": "right"
+    },
+    {
+      "type": "feature",
+      "eyebrow": ".pvmx アプリ",
+      "heading": "43 のアプリを、ワンクリックで",
+      "body": "ファクトリーの .pvmx アプリは、シンセ・リード、ベース、パッド・ストリングス、鍵盤・ベル・撥弦、ドラム・パーカッション、ドライブ・アンプ、モジュレーション・フィルター、ディレイ・リバーブ、キャラクター・ローファイ、ダイナミクスのジャンル別に並んでいます。自分で作った .pvmx も追加できます。",
+      "image": "images/plugvm/home.webp",
+      "align": "left"
+    },
+    {
+      "type": "offer",
+      "eyebrow": "アルファ版",
+      "heading": "Windows 版のアルファ版を配布しています",
+      "body": "ダウンロードのボタンから、インストーラーか zip（インストーラーとライセンス表記をまとめたもの）を選べます。使うときはベータのアクセスコード（ZB-…）を入力します。Wipper などで Ztraqto のベータに Discord でログインしている PC なら、コードなしですぐに使えます。",
+      "items": [
+        "Windows 10 / 11（64 ビット）",
+        "PlugVM（インストゥルメント）と PlugVM FX（エフェクト）を、VST3・CLAP・LV2 で 1 つのインストーラーに",
+        "ZA Client Services を同梱（アクセスコードと Discord ログインに使います）"
+      ],
+      "note": "アルファ版です。まだ十分に確かめられておらず、うまく動かないことがあります。現状のまま提供するもので、動作は保証されません。大切なプロジェクトで使う前にバックアップを取ってください。インストーラーには署名がないため、Windows SmartScreen の警告が出ます。",
+      "url": "https://audio.ztraqto.com/alpha/plugvm/",
+      "linkLabel": "すべてのファイル"
+    },
+    {
+      "type": "specs",
+      "heading": "仕様",
+      "groups": [
+        {
+          "rows": [
+            {
+              "label": "形式",
+              "value": "VST3 / CLAP / LV2"
+            },
+            {
+              "label": "プラグイン",
+              "value": "PlugVM（インストゥルメント）、PlugVM FX（エフェクト）"
+            },
+            {
+              "label": "読み込めるプラグイン",
+              "value": "VST3 / CLAP / LV2"
+            },
+            {
+              "label": "動作環境",
+              "value": "Windows 10 / 11（64 ビット）"
+            },
+            {
+              "label": "インストール先",
+              "value": "Common Files の VST3\\Ztraqto Audio\\PlugVM、CLAP\\Ztraqto Audio\\PlugVM、LV2"
+            },
+            {
+              "label": "バージョン",
+              "value": "0.1.0 Alpha（2026年12月9日）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "PlugVM のアルファ版を試す",
+      "body": "インストーラーをダウンロードして、ベータのアクセスコードを入力すると使えます（Discord でログイン済みの PC ならコードはいりません）。"
+    }
+  ]
+}
