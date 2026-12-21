@@ -34,6 +34,16 @@
   "seoDescription": "Wipper は DAW の画面とマスターの音を録画するプラグイン兼アプリ（VST3 / CLAP / AU / LV2 / スタンドアロン、Windows・macOS）。無料・ログイン不要。",
   "sections": [
     {
+      "type": "slides",
+      "items": [
+        { "image": "images/wipper/editor.webp", "alt": "Wipper のエディタ（FL Studio で録画したところ）" },
+        { "image": "images/wipper/quality-preset.webp", "alt": "品質プリセット" },
+        { "image": "images/wipper/compress.webp", "alt": "圧縮して小さくする" },
+        { "image": "images/wipper/mini-window.webp", "alt": "ミニウィンドウ" },
+        { "image": "images/wipper/languages.webp", "alt": "10 の言語" }
+      ]
+    },
+    {
       "type": "points",
       "heading": "できること",
       "items": [

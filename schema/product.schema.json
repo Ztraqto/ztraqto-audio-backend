@@ -58,9 +58,10 @@
             "showcase",
             "comparison",
             "points",
-            "offer"
+            "offer",
+            "slides"
           ],
-          "description": "statement=大見出し（スクロールで文字が光る） / feature=特徴（画像か動く絵＋説明） / highlights=ポイント / stats=数字（カウントアップ） / gallery=ギャラリー（横スクロール） / specs=仕様表 / quote=引用 / video=YouTube / cta=購入の呼びかけ / showcase=紹介映像のように自動で動くアニメーション（プラグインの画面を描いて再生） / comparison=比較表（列ごとの値、○×は true / false） / points=アピールの箇条書き（番号付き、最初の項目を大きく） / offer=特別な提供の案内（Contributor 版など）"
+          "description": "statement=大見出し（スクロールで文字が光る） / feature=特徴（画像か動く絵＋説明） / highlights=ポイント / stats=数字（カウントアップ） / gallery=ギャラリー（横スクロール） / specs=仕様表 / quote=引用 / video=YouTube / cta=購入の呼びかけ / showcase=紹介映像のように自動で動くアニメーション（プラグインの画面を描いて再生） / comparison=比較表（列ごとの値、○×は true / false） / points=アピールの箇条書き（番号付き、最初の項目を大きく） / offer=特別な提供の案内（Contributor 版など） / slides=ページ上部の大きな枠に出す画像と YouTube 動画（動画が先頭）"
         }
       },
       "allOf": [
@@ -399,6 +400,76 @@
             },
             "required": [
               "youtube"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "slides"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "type": true,
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 12,
+                "description": "ページ上部の大きな枠に出す画像と動画（hero の代わり）。YouTube の動画は書いた位置にかかわらず先頭に並ぶ",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "youtube": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9_-]{11}$",
+                      "description": "YouTube の動画ID（11文字）。再生を押すまで YouTube は読み込まれない"
+                    },
+                    "poster": {
+                      "type": "string",
+                      "description": "動画の再生前に出す画像（images/… のパス、任意）"
+                    },
+                    "image": {
+                      "type": "string",
+                      "description": "画像（images/… のパス）"
+                    },
+                    "alt": {
+                      "type": "string",
+                      "maxLength": 120,
+                      "description": "画像・動画の説明（読み上げ用、任意）"
+                    }
+                  },
+                  "oneOf": [
+                    {
+                      "required": [
+                        "youtube"
+                      ],
+                      "not": {
+                        "required": [
+                          "image"
+                        ]
+                      }
+                    },
+                    {
+                      "required": [
+                        "image"
+                      ],
+                      "not": {
+                        "required": [
+                          "youtube"
+                        ]
+                      }
+                    }
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "items"
             ],
             "additionalProperties": false
           }

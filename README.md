@@ -35,7 +35,22 @@ schema/                 JSON の書き方（VS Code などで補完と確認が�
 
 `sections` の種類: `statement`（大見出し）、`feature`（特徴。`image` か `visual`）、`highlights`（ポイント）、`stats`（数字）、
 `gallery`（`images` を横スクロール）、`specs`（仕様表。`rows` か、見出しごとの `groups`）、`comparison`（比較表）、`points`（アピールの箇条書き。番号付きで最初の項目が大きい）、`offer`（Contributor 版などの案内。`url` は booth.pm / ztraqto.com / discord.gg / discord.com）、`quote`（引用）、`video`（YouTube の動画ID）、`cta`（購入の呼びかけ。`more` で「仕様と比較を見る」のような2つ目のボタン）、
-`showcase`（紹介映像のように自動で動くアニメーション）。
+`showcase`（紹介映像のように自動で動くアニメーション）、`slides`（ページ上部の大きな枠の画像と YouTube 動画。下）。
+
+### slides（ページ上部の画像と動画）
+
+`hero` の画像の代わりに、ページ上部の大きな枠で複数の画像と YouTube の動画を切り替えて見せます（矢印・サムネイル・スワイプ）。
+**YouTube の動画は、書いた位置にかかわらず先頭**に並びます（動画どうし・画像どうしは書いた順）。動画は再生を押すまで YouTube を読み込みません。
+`hero` はそのまま残してください（製品一覧のカードと、`ogImage` がないときの共有画像に使います）。
+
+```json
+{ "type": "slides", "items": [
+  { "youtube": "dQw4w9WgXcQ", "poster": "images/wipper/og.jpg", "alt": "紹介動画" },
+  { "image": "images/wipper/editor.webp", "alt": "エディタ" }
+] }
+```
+
+`items` は 1〜12 個。1 つに `youtube`（動画ID 11 文字、`poster` は再生前の画像で任意）か `image` のどちらか 1 つ。`alt` は説明（任意）。
 
 ### showcase（紹介アニメーション）
 
