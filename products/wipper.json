@@ -3,15 +3,14 @@
   "status": "published",
   "name": "Wipper",
   "tagline": "DAW の画面と音を、そのまま録画",
-  "summary": "DAW に挿すだけで、DAW の画面とマスターの音を合わせて MP4 に録画するプラグイン兼アプリ。録った動画は Discord などに送れる大きさに圧縮できます。Windows 版のベータを無料で配布しています（macOS 版は実験的）。",
+  "summary": "DAW に挿すだけで、DAW の画面とマスターの音を合わせて録画するプラグイン兼アプリ。録った動画は Discord などに送れる大きさに圧縮できます。Windows 版と macOS 版を無料で配布しています。ログインは要りません。",
   "category": "utility",
   "tags": [
-    "BETA",
     "NEW"
   ],
   "download": {
-    "label": "直接ダウンロード",
-    "url": "https://audio.ztraqto.com/beta/wipper/"
+    "label": "ダウンロード",
+    "url": "https://audio.ztraqto.com/download/wipper/"
   },
   "accent": "#E5484D",
   "visual": "wave",
@@ -20,16 +19,19 @@
   "formats": [
     "VST3",
     "CLAP",
+    "AU",
+    "LV2",
     "Standalone"
   ],
   "platforms": [
-    "Windows"
+    "Windows",
+    "macOS"
   ],
-  "version": "0.3.1 Beta",
-  "releaseDate": "2026-12-07",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-21",
   "featured": false,
   "order": 50,
-  "seoDescription": "Wipper は DAW の画面とマスターの音を MP4 に録画するプラグイン兼アプリ（VST3 / CLAP / スタンドアロン、Windows）。ベータ版を無料で配布中。",
+  "seoDescription": "Wipper は DAW の画面とマスターの音を録画するプラグイン兼アプリ（VST3 / CLAP / AU / LV2 / スタンドアロン、Windows・macOS）。無料・ログイン不要。",
   "sections": [
     {
       "type": "points",
@@ -45,7 +47,7 @@
         },
         {
           "title": "送れる大きさに圧縮",
-          "body": "録った動画を Discord（20 MB）などに合わせた大きさに圧縮できます。"
+          "body": "録った動画を Discord（10 MB）などに合わせた大きさに圧縮できます。"
         },
         {
           "title": "落ちても録画が残る",
@@ -87,15 +89,15 @@
     },
     {
       "type": "offer",
-      "eyebrow": "ベータ版",
-      "heading": "Windows 版のベータを無料で配布しています",
-      "body": "ダウンロードのボタンから、インストーラーか zip（インストーラーとインストールの説明書をまとめたもの）を選べます。使うときは Discord でログインし、DTM プラグイン開発コミュニティ「Plugnity」（Discord）に参加します。感想・不具合の報告も Plugnity で受け付けています。",
+      "eyebrow": "無料",
+      "heading": "Wipper 1.0.0 を無料で配布しています",
+      "body": "ダウンロードのボタンから、インストーラーか zip（インストーラーとインストールの説明書をまとめたもの）を選べます。ダウンロードの前に、X のポストのリンクを共有メニューからコピーして貼り付けてください。ログインやアカウントは要りません。感想・不具合の報告は、DTM プラグイン開発コミュニティ「Plugnity」（Discord）で受け付けています。",
       "items": [
-        "Windows 10 / 11（64 ビット）",
-        "スタンドアロン版・VST3 版・CLAP 版を 1 つのインストーラーで",
+        "Windows 10 / 11（64 ビット）: スタンドアロン・VST3・CLAP・LV2 を 1 つのインストーラーで",
+        "macOS 13 以降: AU・VST3・CLAP・LV2",
         "インストーラーと説明書をまとめた zip もあります"
       ],
-      "note": "ベータ版は現状のまま提供するもので、動作は保証されません。大切な録画やプロジェクトで使う前にバックアップを取ってください。macOS 版（AU / VST3 / CLAP / LV2、macOS 13 以降）は実験的に配布しています。まだ十分に確かめられておらず、うまく動かないことがあります。",
+      "note": "macOS 版のインストーラーは、署名と公証がまだのため、最初に開くときに macOS に止められます。開き方は zip の中の説明書を見てください。以前のベータ版は「Index of /beta/」に保管していますが、使用はおすすめしません。",
       "url": "https://audio.ztraqto.com/plugnity",
       "linkLabel": "Plugnity について"
     },
@@ -107,23 +109,23 @@
           "rows": [
             {
               "label": "形式",
-              "value": "VST3 / CLAP / スタンドアロン"
+              "value": "VST3 / CLAP / LV2 / スタンドアロン（Windows）、AU / VST3 / CLAP / LV2（macOS）"
             },
             {
               "label": "動作環境",
-              "value": "Windows 10 / 11（64 ビット）、macOS 13 以降（実験的）"
+              "value": "Windows 10 / 11（64 ビット）、macOS 13 以降"
             },
             {
               "label": "録画",
-              "value": "MP4（H.264）"
+              "value": "MP4 / MOV / MKV / WebM / GIF（映像は H.264 など。使えるコーデックは OS と PC によって変わります）"
             },
             {
               "label": "音声",
-              "value": "AAC / Opus / FLAC"
+              "value": "AAC / Opus / FLAC / PCM、最大 8 トラック"
             },
             {
               "label": "バージョン",
-              "value": "0.3.1 Beta（2026年12月7日）"
+              "value": "1.0.0（2026年12月21日）"
             }
           ]
         }
@@ -131,8 +133,8 @@
     },
     {
       "type": "cta",
-      "heading": "Wipper のベータ版を試す",
-      "body": "インストーラーをダウンロードして、Discord でログインすると使えます（Plugnity への参加が必要です）。"
+      "heading": "Wipper をダウンロード",
+      "body": "無料です。ログインもアカウントも要りません。"
     }
   ]
 }
