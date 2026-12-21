@@ -36,6 +36,7 @@
     {
       "type": "slides",
       "items": [
+        { "youtube": "izuT43dzMVs", "poster": "images/wipper/video-release.jpg", "alt": "Wipper 正式リリース！（紹介動画）" },
         { "image": "images/wipper/editor.webp", "alt": "Wipper のエディタ（FL Studio で録画したところ）" },
         { "image": "images/wipper/quality-preset.webp", "alt": "品質プリセット" },
         { "image": "images/wipper/compress.webp", "alt": "圧縮して小さくする" },
