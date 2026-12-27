@@ -1,6 +1,6 @@
 {
   "$schema": "../schema/product.schema.json",
-  "status": "published",
+  "status": "draft",
   "name": "DirectChrome",
   "tagline": "Chromium搭載ブラウザプラグイン",
   "summary": "DAW の中でブラウザを開き、その音声をそのまま DAW へ送るプラグイン。",

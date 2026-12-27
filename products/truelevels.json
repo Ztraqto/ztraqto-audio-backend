@@ -1,6 +1,6 @@
 {
   "$schema": "../schema/product.schema.json",
-  "status": "published",
+  "status": "draft",
   "name": "TrueLevels",
   "tagline": "ゲインマッチプラグイン",
   "summary": "入力／出力のラウドネスを自動で揃えるゲインマッチプラグイン。ミックスの比較作業を正確に行えます。",

@@ -1,6 +1,6 @@
 {
   "$schema": "../schema/product.schema.json",
-  "status": "published",
+  "status": "draft",
   "name": "Fatnessor",
   "tagline": "60種類のディストーションアルゴリズム搭載プラグイン",
   "summary": "多彩なディストーションアルゴリズムを備えた VST3/AU 対応のディストーションプラグイン。",
