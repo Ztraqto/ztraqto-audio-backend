@@ -1,0 +1,201 @@
+{
+  "$schema": "../schema/product.schema.json",
+  "status": "published",
+  "name": "Kitchen Timer",
+  "tagline": "DAW の中でも、単体でも使えるキッチンタイマー",
+  "summary": "ボタンを押すだけの、いつものキッチンタイマーが、DAW の中でも、単体のアプリとしても使えます。作業時間や休憩の区切りに。タイマーだけを画面に浮かべたり、アラームの音を楽器として演奏したりもできます。Windows 版と macOS 版を無料で配布しています。ログインは要りません。",
+  "category": "utility",
+  "tags": [
+    "NEW"
+  ],
+  "download": {
+    "label": "ダウンロード",
+    "url": "https://audio.ztraqto.com/download/kitchen-timer/"
+  },
+  "accent": "#F0301C",
+  "visual": "wave",
+  "hero": "images/kitchen-timer/timer.webp",
+  "ogImage": "images/kitchen-timer/og.jpg",
+  "formats": [
+    "VST3",
+    "CLAP",
+    "AU",
+    "LV2",
+    "Standalone"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "version": "1.0.0",
+  "releaseDate": "2027-01-02",
+  "featured": false,
+  "order": 55,
+  "seoDescription": "Kitchen Timer は DAW の中でも単体でも使えるキッチンタイマー（VST3 / CLAP / AU / LV2 / スタンドアロン、Windows・macOS）。カウントダウンと数え上げ、音と通知、タイマーだけを浮かべる別ウィンドウ、アラームの音を演奏できる音源。無料・ログイン不要。",
+  "sections": [
+    {
+      "type": "slides",
+      "items": [
+        {
+          "image": "images/kitchen-timer/timer.webp",
+          "alt": "Kitchen Timer の画面"
+        },
+        {
+          "image": "images/kitchen-timer/floating.webp",
+          "alt": "タイマーだけを浮かべた別ウィンドウ（後ろの画面はイメージ）"
+        },
+        {
+          "image": "images/kitchen-timer/count-up.webp",
+          "alt": "数え上げているところ"
+        },
+        {
+          "image": "images/kitchen-timer/instrument.webp",
+          "alt": "アラームの音を演奏しているところ（押さえている音名が液晶に出る）"
+        },
+        {
+          "image": "images/kitchen-timer/reset.webp",
+          "alt": "右クリックで分だけリセット"
+        },
+        {
+          "image": "images/kitchen-timer/settings.webp",
+          "alt": "設定"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "heading": "できること",
+      "items": [
+        {
+          "title": "押すだけで、すぐ計れる",
+          "body": "MIN と SEC で時間を足して、STOP / START で開始。本物のキッチンタイマーと同じ操作です。99 分 59 秒まで計れます。"
+        },
+        {
+          "title": "タイマーだけを、別ウィンドウに",
+          "body": "背景を透かして、タイマー本体だけを画面に浮かべられます。DAW のプラグイン画面を閉じても残ります。"
+        },
+        {
+          "title": "DAW がなくても使える",
+          "body": "スタンドアロン版は、そのまま開けるアプリです。DAW を立ち上げていないときのタイマーにも。"
+        },
+        {
+          "title": "画面を閉じていても進む",
+          "body": "DAW のプラグイン画面を閉じていても、パソコンがスリープしていても、時間は進みます。終わると OS の通知でも知らせます。"
+        },
+        {
+          "title": "アラームの音で演奏できる",
+          "body": "DAW の中では、いつものアラームの音を MIDI ノートで鳴らせます。弾いた音は、そのまま曲に使えます。"
+        },
+        {
+          "title": "タイマーの音は、書き出しに入らない",
+          "body": "ボタンの音とアラームは、プロジェクトの書き出しには入りません（実時間で録音した音声には入ります）。MIDI ノートで演奏した音は入ります。"
+        },
+        {
+          "title": "設定はプロジェクトに保存",
+          "body": "設定した時間・音量・ミュートは、プロジェクトと一緒に保存されます。開いただけで勝手に動き出すことはありません。"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "eyebrow": "別ウィンドウ",
+      "heading": "作業の横に、タイマーだけを浮かべる",
+      "body": "設定でオンにすると、プラグインの枠も背景もない、タイマー本体だけのウィンドウになります。赤い部分をつかんで好きな場所へ、端をつかめば好きな大きさに。ボタンの操作はそのままです。",
+      "image": "images/kitchen-timer/floating.webp",
+      "align": "right"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "アラーム",
+      "heading": "終わったら、音と通知で",
+      "body": "0:00 になるとアラームが鳴り、OS の通知も出ます。3 つのボタンのどれかを押すまで鳴り続けます。",
+      "image": "images/kitchen-timer/alarm.webp",
+      "align": "left"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "楽器",
+      "heading": "アラームの音を、鍵盤で弾く",
+      "body": "短く弾けば「ピッ」と 1 回、押し続ければアラームと同じ「ピピピピッ」。和音も弾けて、押さえている音名が液晶に出ます。初めは元のアラームの高さのままで、標準の音程より少し低めです。ほかの楽器と合わせるときは、設定の「鍵盤の音程に合わせる」をオンに。演奏できるのは DAW の中だけです。",
+      "image": "images/kitchen-timer/instrument.webp",
+      "align": "right"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "数え上げ",
+      "heading": "時間を決めずに押せば、経過時間を計る",
+      "body": "0:00 のまま STOP / START を押すと、数え上げが始まります。途中で時間を足すと、そこからカウントダウンに切り替わります。",
+      "image": "images/kitchen-timer/count-up.webp",
+      "align": "left"
+    },
+    {
+      "type": "feature",
+      "eyebrow": "設定",
+      "heading": "設定は、歯車の中に",
+      "body": "タイマーと楽器それぞれの音量、別ウィンドウ、鍵盤の音程、言語（日本語・English）は、液晶の右下の歯車から。タイマーの見た目はそのままです。",
+      "image": "images/kitchen-timer/settings.webp",
+      "align": "right"
+    },
+    {
+      "type": "offer",
+      "eyebrow": "無料",
+      "heading": "Kitchen Timer 1.0.0 を無料で配布しています",
+      "body": "ダウンロードのボタンから、インストーラーか zip（インストーラーとインストールの説明書をまとめたもの）を選べます。ログインやアカウントは要りません。感想・不具合の報告は、DTM プラグイン開発コミュニティ「Plugnity」（Discord）で受け付けています。",
+      "items": [
+        "Windows 10 / 11（64 ビット）: スタンドアロン・VST3・CLAP・LV2 を 1 つのインストーラーで",
+        "macOS 13 以降: スタンドアロン・AU・VST3・CLAP・LV2",
+        "インストーラーと説明書をまとめた zip もあります"
+      ],
+      "note": "macOS 版は、Mac の実機ではまだ動作を確認していません。署名と公証もまだのため、最初に開くときに macOS に止められます。開き方は zip の中の説明書を見てください。",
+      "url": "https://audio.ztraqto.com/plugnity",
+      "linkLabel": "Plugnity について"
+    },
+    {
+      "type": "specs",
+      "heading": "仕様",
+      "groups": [
+        {
+          "rows": [
+            {
+              "label": "形式",
+              "value": "スタンドアロン / VST3 / CLAP / LV2（Windows）、スタンドアロン / AU / VST3 / CLAP / LV2（macOS）"
+            },
+            {
+              "label": "種類",
+              "value": "インストゥルメント（音源）"
+            },
+            {
+              "label": "演奏",
+              "value": "MIDI ノート 36〜108、同時に 16 音まで。ベロシティ、ピッチベンド（±2 半音）に対応（DAW の中だけ）"
+            },
+            {
+              "label": "動作環境",
+              "value": "Windows 10 / 11（64 ビット）、macOS 13 以降（Apple Silicon / Intel）"
+            },
+            {
+              "label": "計れる時間",
+              "value": "99 分 59 秒まで（カウントダウン、数え上げ）"
+            },
+            {
+              "label": "言語",
+              "value": "日本語 / English"
+            },
+            {
+              "label": "効果音",
+              "value": "小森平（taira-komori.net）"
+            },
+            {
+              "label": "バージョン",
+              "value": "1.0.0（2027年1月2日）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Kitchen Timer をダウンロード",
+      "body": "無料です。ログインもアカウントも要りません。"
+    }
+  ]
+}
